@@ -14,7 +14,7 @@ const Herosec = () => {
   ];
   return (
     <div>
-      <div className="flex justify-between w-[100%] px-5 md:px-10 lg:px-15 xl:px-20 xl:gap-15">
+      <div className="flex justify-between w-[100%]  xl:gap-15">
         {/* Left Information section */}
         <div className="flex flex-col justify-center w-[100%] xl:w-[50%] gap-3 md:gap-6  font-[monosans]">
           {/* Heading Section */}
