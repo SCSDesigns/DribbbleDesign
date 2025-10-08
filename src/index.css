@@ -12,3 +12,29 @@
 /* .category:nth-child() {
     background-color: #999;
 } */
+
+.card {
+
+}
+
+
+
+.btmbg {
+    transition: all ease 0.3s;
+    background: linear-gradient(transparent, black);
+    position: absolute;
+    bottom: -60px;
+}
+
+.card:hover .btmbg {
+    bottom: 0;
+}
+
+/* .btmbg {
+    position: absolute;
+    bottom: -70px;
+} */
+/* .card:hover .btmbg {
+    bottom: 50px;
+    transition: all ease 0.3s;
+    /* transform: rotate(40deg); */

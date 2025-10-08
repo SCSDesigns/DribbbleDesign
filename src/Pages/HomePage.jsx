@@ -5,6 +5,8 @@ import Topbutton from "../components/Topbutton";
 import Herosec from "../components/Herosec";
 import Notification from "../components/Notification";
 import FilterBar from "../components/FilterBar";
+import Cards from "../components/Cards";
+import Footer from "../components/Footer";
 
 const HomePage = () => {
   return (
@@ -15,6 +17,9 @@ const HomePage = () => {
         <Herosec />
         <Notification />
         <FilterBar/>
+        <Cards/>
+        
+        <Footer/>
       </div>
 
       <Topbutton />
