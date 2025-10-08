@@ -7,6 +7,7 @@ import Notification from "../components/Notification";
 import FilterBar from "../components/FilterBar";
 import Cards from "../components/Cards";
 import Footer from "../components/Footer";
+import Scroller from "../components/Scroller";
 
 const HomePage = () => {
   return (
@@ -18,7 +19,7 @@ const HomePage = () => {
         <Notification />
         <FilterBar/>
         <Cards/>
-        
+        <Scroller/>
         <Footer/>
       </div>
 
