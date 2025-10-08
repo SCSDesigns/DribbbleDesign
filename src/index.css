@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: monosans;
+    src: url(./assets/mono-sans.woff2);
+}
+
+* {
+    scrollbar-width: none;
+}
